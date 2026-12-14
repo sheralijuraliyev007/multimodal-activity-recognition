@@ -1,0 +1,9 @@
+data/
+venv/
+*.mp4
+*.npy
+*.pt
+*.pth
+mlruns/
+wandb/
+__pycache__/

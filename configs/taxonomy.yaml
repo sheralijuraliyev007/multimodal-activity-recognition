@@ -1,16 +1,16 @@
-# configs/taxonomy.yaml
 posture_movement:
-  sitting:        [10, 11, 59, 123, 125, 135, 151]
-  lying:          [122, 124, 134, 133, 146]
+  sitting_lying:
+    [10, 11, 59, 123, 125, 135, 151, 122, 124, 134, 133, 146]
   standing_moving: [60, 97, 150, 154]
 
 object_handling:
-  handling_objects:   # hold / put / take / throw
-    [0, 15, 20, 26, 33, 40, 47, 53, 61, 67, 70, 76, 83, 84, 93, 98, 107, 115, 118, 128, 137,
-     1, 9, 17, 22, 28, 34, 42, 49, 54, 62, 68, 71, 77, 81, 86, 99, 109, 116, 119, 130,
+  holding:
+    [0, 15, 20, 26, 33, 40, 47, 53, 61, 67, 70, 76, 84, 93, 98, 107, 115, 118, 128, 137]
+  moving_objects:   # put, take, throw, reach
+    [1, 9, 17, 22, 28, 34, 42, 49, 54, 62, 68, 71, 77, 81, 83, 86, 99, 109, 116, 119, 130,
      2, 18, 23, 30, 35, 43, 44, 50, 56, 63, 69, 73, 79, 100, 110, 117, 120, 138,
      3, 24, 31, 36, 45, 58, 64, 74, 80, 101, 126]
-  open_close_operate: # doors, lids, lights, fixing
+  open_close_operate:
     [6, 7, 8, 21, 25, 27, 39, 41, 46, 48, 89, 90, 103, 104, 105, 112, 113, 136, 140, 141, 142, 143]
   tidy_wash_clean:
     [4, 5, 12, 13, 37, 38, 75, 82, 91, 95, 102, 111, 114, 121, 127, 139]
@@ -19,7 +19,3 @@ daily_living:
   eating_drinking_cooking: [65, 66, 106, 108, 129, 147, 156]
   dressing_grooming:       [55, 57, 144, 148, 155]
   screen_reading_work:     [14, 16, 19, 32, 51, 52, 87, 88, 92, 96, 131, 132, 145]
-
-# left out on purpose (mostly face or expression, which body pose can't see):
-# 29, 85, 94, 149, 152, 153 (smiling, laughing, sneezing)
-# 72, 78 (snuggling with a blanket or pillow: unclear if sitting or lying)
